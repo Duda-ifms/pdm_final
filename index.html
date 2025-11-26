@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PWA GPS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Leaflet -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"
+    />
+
+    <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+    <h1>Roteiro de Viagem</h1>
+
+    <button id="btnGPS">Obter Localização</button>
+    <button id="btnSalvar">Salvar Local Atual</button>
+
+    <div id="map"></div>
+
+    <h2>Lugares Salvos</h2>
+    <ul id="lista"></ul>
+
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Registrar SW -->
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("sw.js");
+        }
+    </script>
+
+</body>
+</html>
